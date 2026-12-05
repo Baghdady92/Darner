@@ -184,7 +184,7 @@ commit and its author.
   their source.
 - **FQY55kai**, **myokex**
   (with Spexivus, joroyt and tightfall), Joshua Odom, **Geckomacabre** and **cxy0072019-sketch**.
-- **[XCL](https://github.com/ivall/xcl)** (GPL-2.0-only) was read for how the same title behaves under another
+- **ivall and contributors** (GPL-2.0-only) was read for how the same title behaves under another
   layer. One part was ported from it (the decoder and emulation of console-only CPU instructions,
   `crates/darner-loader/src/console_insn.rs`); its licence does not combine with this project's, so
   that part is to be replaced or removed.

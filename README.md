@@ -1934,7 +1934,7 @@ is the end of a long comparison, not the start of the work.
 We built, ran and measured many projects on the same NVIDIA PC: Leonida,
 work by Marvisak, fxceless, avatarmanz, Belobug, DexNom and CGBJ,
 along with Kelvaroq's work and Neptune,
-xcl (another layer for the same title) and then
+work by ivall and contributors on another layer for the same title and then
 work by readmet3xt-lab and contributors. On each we found what
 stopped it on an RTX card, fixed or worked around it, measured the result, and
 carried what we learned to the next. Every pull request sent here was built
@@ -2509,7 +2509,7 @@ A tree of other people's work with a little on top; the history is kept.
     (`crates/darner-shader/src/gfx10/opcodes.rs`, `crates/darner-formats/src/texture.rs`).
   - **Xbox2Windows** (MIT): BC2 format constants
     (`crates/darner-formats/src/bcpack_bc2_tables.rs`).
-  - **XCL** (github.com/ivall/xcl, GPL-2.0-only): the decoder and emulation of
+  - **ivall and contributors** (GPL-2.0-only): the decoder and emulation of
     console-only CPU instructions (`crates/darner-loader/src/console_insn.rs`,
     `console_insn_decode.rs`). GPL-2.0-only code does not combine with this project's
     GPL-3.0-or-later licence: this part is to be replaced with code written from the
