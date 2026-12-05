@@ -2483,17 +2483,23 @@ to check memory on systems with 32 GB of RAM or GPUs with 8 GB of VRAM.
 
 A tree of other people's work with a little on top; the history is kept.
 
-- **[foxhound](https://github.com/readmet3xt-lab/foxhound)** by
-  readmet3xt-lab: the base of this fork since 2026-11-26, and through it:
-- **VIctory** by Marvisak and its
-  contributors: the loader, the runtime services, the Direct3D 12 back end and
-  the shader recompiler.
-- **fxceless/victory-fork**,
-  **avatarmanz/VIctory-7900XTX**,
-  **codec-d/cool_fox**,
-  **DexNom/VIctory**,
-  **Belobug/VIctory-Belobug-AMD**
-  and the others foxhound's README names.
+- **readmet3xt-lab and contributors** — the current code base, including
+  native 1440p output for the Series X profile, Streamline integration and
+  lighting and reflection work.
+- **Marvisak and contributors** — the loader, runtime services, Direct3D 12
+  backend and shader recompiler.
+- **fxceless and contributors** — rendering compatibility fixes and integration
+  of community pull requests.
+- **avatarmanz** — submission pipeline, write guards, relay and performance
+  improvements.
+- **codec-d** — the earlier code base from which the current graphics work
+  developed.
+- **DexNom** — native 1440p output, the Series X FidelityFX path and ray
+  tracing fixes.
+- **Belobug** — lighting estimates, renderer and heap work, texture upload
+  ordering and the frame rate switch.
+- **Other contributors to the technical foundations** are credited in the
+  [graphics documentation](docs/README-nvidia.md#credits).
 - Everyone who sent pull requests to this project: they are named in
   [CREDITS.md](CREDITS.md).
 - Testing save sharing (F1 > EXPORT SAVE / IMPORT SAVE) with their own saves:
