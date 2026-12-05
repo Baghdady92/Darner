@@ -480,7 +480,7 @@ title reads). Steam starts `darner.exe` itself:
 Options, requirements in full and the details are under
 [How to run it](#how-to-run-it).
 
-Darner began as a fork of VIctory and is tuned for
+Darner began as a fork of the compatibility layer by Marvisak and contributors and is tuned for
 **NVIDIA RTX** cards.
 
 ## The F1 menu: every setting explained
@@ -1932,14 +1932,10 @@ For logs and tests:
 This repository did not come from one place, and the base it stands on today
 is the end of a long comparison, not the start of the work.
 We built, ran and measured many projects on the same NVIDIA PC: Leonida,
-Marvisak's VIctory,
-fxceless's fork,
-the 7900 XTX fork,
-Belobug's,
-DexNom's,
-CGBJ's cool_fox, Kelvaroq's, Neptune,
+work by Marvisak, fxceless, avatarmanz, Belobug, DexNom and CGBJ,
+along with Kelvaroq's work and Neptune,
 xcl (another layer for the same title) and then
-[foxhound](https://github.com/readmet3xt-lab/foxhound). On each we found what
+work by readmet3xt-lab and contributors. On each we found what
 stopped it on an RTX card, fixed or worked around it, measured the result, and
 carried what we learned to the next. Every pull request sent here was built
 and run on the same card before it was merged. No single project got here
@@ -2321,18 +2317,17 @@ need it.
 
 801 pull requests from 261 contributors merged so far (as of 2026-11-30).
 
-### The base since 2026-11-26: foxhound
+### The base since 2026-11-26: readmet3xt-lab and contributors
 
-On 2026-11-26 this fork moved onto
-[readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)
+On 2026-11-26 this fork adopted the code base by readmet3xt-lab and contributors
 (`02fc18a`, GPL-3.0-or-later). On the same PC it ran the same rooms at close to
 twice the frame rate of what this fork had, at a higher resolution, so its
 tree is now this one's, with its history kept, and this fork's own additions
-are on top. What foxhound is and how it got there is in its own README, kept as
+are on top. The authors describe their work in the README preserved as
 [docs/README-nvidia.md](docs/README-nvidia.md); its measurements are in
 [docs/findings.md](docs/findings.md).
 
-What foxhound brings:
+What readmet3xt-lab and contributors brought:
 
 - the Series X profile at a native 2560x1440;
 - DLSS Super Resolution and DLSS Frame Generation through NVIDIA Streamline,
@@ -2357,7 +2352,7 @@ rooms.
 | Device losses, crashes | none in the measured runs |
 | Before this base (Series S, 720p to 1080p by DLSS) | 15-17 frames a second in the same rooms |
 
-foxhound's own measurements, on an RTX 4070 SUPER, are in its README.
+The authors' measurements on an RTX 4070 SUPER are in their README.
 
 What is known to be wrong:
 
@@ -2373,10 +2368,10 @@ What is known to be wrong:
 - **Frames are only generated while the game's window has the focus**, and
   about a second passes after a change before they come.
 - **The first run of every new build stutters** while the driver compiles
-  pipelines (foxhound's README, *Warming up*, says how to make them ahead).
+  pipelines (see *Warming up* in [the graphics README](docs/README-nvidia.md)).
 - "SAVE AND RESTART NOW" can leave the old game's process behind without a
   window; it goes when the PC restarts.
-- What foxhound lists as wrong (the heat-haze pass left out, hitches in
+- What the authors list as known issues (the heat-haze pass left out, hitches in
   cutscenes) applies here too.
 
 ## How to run it
@@ -2456,7 +2451,7 @@ to check memory on systems with 32 GB of RAM or GPUs with 8 GB of VRAM.
 
 ## How it works, and the findings
 
-- [docs/README-nvidia.md](docs/README-nvidia.md): foxhound's own README
+- [docs/README-nvidia.md](docs/README-nvidia.md): README by readmet3xt-lab and contributors
   (set-up by hand, warming up, its switches).
 - [docs/troubleshooting.md](docs/troubleshooting.md): common errors and what
   to do about them.
